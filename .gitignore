@@ -1,0 +1,41 @@
+# Maven build directory
+target/
+work/
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.recommenders/
+.metadata/
+bin/
+out/
+.vscode/
+
+# TestNG specific temporary files
+test-output/
+temp-testng.custom.xml
+
+# Allure Reports temporary and generated files
+allure-report/
+.allure/
+
+# Driver executables and logs
+*.log
+chromedriver
+geckodriver
+IEDriverServer
+chromedriver.exe
+geckodriver.exe
+IEDriverServer.exe
+msedgedriver.exe
+
+# System specific files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
